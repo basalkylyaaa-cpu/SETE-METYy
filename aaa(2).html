@@ -1,0 +1,670 @@
+<DOKTYPE html!>
+<html>
+<head>
+
+<h1>تابلت SETY MYTE<h1>    <h1>SEET METE</h1>
+<hr>
+<p>يستخدم هذه التابلت للعديد من الاغراض لبرمحه وللعب الالعاب<p>
+
+    <title>تابلت</title>
+  
+   <meta charset="UTF-8">
+   <title>المواصفات</title>
+   
+   <style>
+   body { font-family: Arial, sans-serif; padding: 20px; }
+   h1 { color: ; }
+  </style>
+  <head>
+  <style>
+  /* ======== الخلفية والنص ======== */
+  body {
+  background-color: #000; /* أسود */
+  color: #fff; /* نص أبيض */
+  position: relative; /* مهم للخطوط المتحركة */
+  overflow: hidden;
+  }
+ 
+  /* ======== نص متوهج ======== */
+  .glow-text {
+  font-size: 2rem;
+  color: #fff;
+  text-align: center;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.5), 
+  0 0 20px rgba(255, 255, 255, 0.3);
+  }
+  
+  /* ======== الخطوط الزرقاء ======== */
+  .blue-line {
+  position: absolute;
+  width: 2px;
+  height: 100px;
+  background: #00f;
+  opacity: 0;
+  animation: pulse 3s infinite;
+  }
+  
+  @keyframes pulse {
+  0% { opacity: 0; transform: translateY(0) scaleY(0.5); }
+  50% { opacity: 1; transform: translateY(0) scaleY(1.2); }
+  100% { opacity: 0; transform: translateY(0) scaleY(0.5); }
+  }
+  
+  /* يمكنك تغيير موضع كل خط */
+  .line1 { left: 20%; animation-delay: 0s; }
+  .line2 { left: 40%; animation-delay: 0.5s; }
+  .line3 { left: 60%; animation-delay: 1s; }
+  .line4 { left: 80%; animation-delay: 1.5s; }
+   </head>
+   <body>
+   <button class="btn" onclick="toggleSpecs()">المواصفات</button>
+   
+   <div id="specsContent" style="display:none; margin-top:20px; padding:15px; border:1px solid #000; background-color:#f5f5f5;">
+   <h2>المواصفات</h2>
+   <p>يحتوي هذه التابلت على العديد من المميزات ومنها </p>
+   <ul>
+   <li>ذاكره60</li>
+   <li>مع شاشه بحجم 40بكسل</li>
+   <li>ومعالج nsh30</li>
+   <li>اطلب الان الكميه محدوده والسعر عالمي</li>
+   </ul>
+   </div>
+   
+   <script>
+   function toggleSpecs() {
+   var content = document.getElementById("specsContent");
+   content.style.display = (content.style.display === "none") ? "block" : "none";
+   }
+   </script>
+   
+   <style>
+   .btn {
+   background-color: black;
+   color: white;
+   padding: 10px 100px;
+   border-radius: 100px;
+   text-decoration: none;
+   font-size: 20px;
+   cursor: pointer;
+   }
+   </style>
+   </ul>
+   <style type="text/css">
+   <style>
+   /* ======== الخلفية ======== */
+   body {
+   background-color: #000;
+   color: #fff;
+   position: relative;
+   overflow: hidden;
+   }
+   
+   /* ======== جعل كل النصوص متوهجة ======== */
+   body * {
+   text-shadow: 0 0 5px rgba(255,255,255,0.5),
+   0 0 10px rgba(255,255,255,0.3);
+   }
+   
+   /* ======== الخطوط الزرقاء ======== */
+   .blue-line {
+   position: absolute;
+   width: 2px;
+   height: 100px;
+   background: #00f;
+   opacity: 0;
+   animation: pulse 3s infinite;
+   }
+   
+   @keyframes pulse {
+   0% { opacity: 0; transform: scaleY(0.5); }
+   50% { opacity: 1; transform: scaleY(1.2); }
+   100% { opacity: 0; transform: scaleY(0.5); }
+   }
+   </style>
+   
+   <script>
+   // ======== إنشاء الخطوط الزرقاء تلقائيًا ========
+   document.addEventListener("DOMContentLoaded", function() {
+   const numLines = 10; // عدد الخطوط الزرقاء
+   for (let i = 0; i < numLines; i++) {
+   const line = document.createElement('div');
+   line.classList.add('blue-line');
+   line.style.left = (Math.random() * 100) + '%'; // موقع عشوائي
+   line.style.top = (Math.random() * 100) + '%';
+   line.style.height = (50 + Math.random() * 150) + 'px'; // ارتفاع عشوائي
+   line.style.animationDelay = (Math.random() * 2) + 's'; // تأخير عشوائي
+   document.body.appendChild(line);
+   }
+   });
+   </script>
+   </style>
+<body>
+    <!-- بداية قائمة المنتجات -->
+    <div style="display: flex; flex-wrap: wrap; gap: 20px; padding: 20px;">
+    
+    <!-- المنتج 1 -->
+    <div style="border: 1px solid black; padding: 20px; width: 200px; text-align: center;">
+    <h1>المنتح انته تضيفه </h1>
+    <p>وصف قصير للمنتج</p>
+    <a href="http://example.insta" target="_blank">تواصل معنا</a>
+    <a href="صفحة_المواصفات.html" 
+    style="display:inline-block; margin-top:10px; padding:10px 15px; 
+    background-color:#007bff; color:white; text-decoration:none; 
+    border-radius:5px;">
+    المواصفات
+    </a>
+    </div>
+    
+    <!-- المنتج 2 -->
+    <div style="border: 1px solid black; padding: 20px; width: 200px; text-align: center;">
+    <h3>المنتج 2</h3>
+    <p>وصف قصير للمنتج</p>
+    <a href="http://example.insta" target="_blank">تواصل معنا</a>
+    </div>
+    
+    <!-- المنتج 3 -->
+    <div style="border: 1px solid black; padding: 20px; width: 200px; text-align: center;">
+    <h3>المنتج 3</h3>
+    <p>وصف قصير للمنتج</p>
+    <a href="http://example.insta" target="_blank">تواصل معنا</a>
+    </div>
+    
+    <!-- يمكنك إضافة المزيد بنفس الشكل -->
+    </div>
+    <!-- نهاية قائمة المنتجات --><!-- بداية قائمة المنتجات -->
+    <div style="display: flex; flex-wrap: wrap; gap: 20px; padding: 20px;">
+    
+    <!-- المنتج 1 -->
+    <div style="border: 1px solid black; padding: 20px; width: 200px; text-align: center;">
+    <h3>المنتج 1</h3>
+    <p>وصف قصير للمنتج</p>
+    <a href="http://example.insta" target="_blank">تواصل معنا</a>
+    </div>
+    
+    <!-- المنتج 2 -->
+    <div style="border: 1px solid black; padding: 20px; width: 200px; text-align: center;">
+    <h3>المنتج 2</h3>
+    <p>وصف قصير للمنتج</p>
+    <a href="http://example.insta" target="_blank">تواصل معنا</a>
+    </div>
+    <!-- المنتج 3 -->
+    <div style="border: 1px solid black; padding: 20px; width: 200px; text-align: center;">
+    <h3>المنتج 3</h3>
+    <p>وصف قصير للمنتج</p>
+    <a href="http://example.insta" target="_blank">تواصل معنا</a>
+    </div>
+    
+    <!-- يمكنك إضافة المزيد بنفس الشكل -->
+    </div>
+    <!-- نهاية قائمة المنتجات --><!-- بداية قائمة المنتجات -->
+    <div style="display: flex; flex-wrap: wrap; gap: 20px; padding: 20px;">
+    
+    <!-- المنتج 1 -->
+    <div style="border: 1px solid black; padding: 20px; width: 200px; text-align: center;">
+    <h3>المنتج 1</h3>
+    <p>وصف قصير للمنتج</p>
+    <a href="http://example.insta" target="_blank">تواصل معنا</a>
+    </div>
+    
+    <!-- المنتج 2 -->
+    <div style="border: 1px solid black; padding: 20px; width: 200px; text-align: center;">
+    <h3>المنتج 2</h3>
+    <p>وصف قصير للمنتج</p>
+    <a href="http://example.insta" target="_blank">تواصل معنا</a>
+    </div>
+    
+    <!-- المنتج 3 -->
+    <div style="border: 1px solid black; padding: 20px; width: 200px; text-align: center;">
+    <h3>المنتج 3</h3>
+    <p>وصف قصير للمنتج</p>
+    <a href="http://example.insta" target="_blank">تواصل معنا</a>
+    </div>
+    
+    <!-- يمكنك إضافة المزيد بنفس الشكل -->
+    </div>
+    <!-- نهاية قائمة المنتجات --><!-- بداية قائمة المنتجات -->
+    <div style="display: flex; flex-wrap: wrap; gap: 20px; padding: 20px;">
+    
+    <!-- المنتج 1 -->
+    <div style="border: 1px solid black; padding: 20px; width: 200px; text-align: center;">
+    <h3>المنتج 1</h3>
+    <p>وصف قصير للمنتج</p>
+    <a href="http://example.insta" target="_blank">تواصل معنا</a>
+    </div>
+    
+    <!-- المنتج 2 -->
+    <div style="border: 1px solid black; padding: 20px; width: 200px; text-align: center;">
+    <h3>المنتج 2</h3>
+    <p>وصف قصير للمنتج</p>
+    <a href="http://example.insta" target="_blank">تواصل معنا</a>
+    </div>
+    
+    <!-- المنتج 3 -->
+    <div style="border: 1px solid black; padding: 20px; width: 200px; text-align: center;">
+    <h3>المنتج 3</h3>
+    <p>وصف قصير للمنتج</p>
+    <a href="http://example.insta" target="_blank">تواصل معنا</a>
+    </div>
+    
+    <!-- يمكنك إضافة المزيد بنفس الشكل -->
+    </div>
+    <!-- نهاية قائمة المنتجات --><!-- بداية قائمة المنتجات -->
+    <div style="display: flex; flex-wrap: wrap; gap: 20px; padding: 20px;">
+    
+    <!-- المنتج 1 -->
+    <div style="border: 1px solid black; padding: 20px; width: 200px; text-align: center;">
+    <h3>المنتج 1</h3>
+    <p>وصف قصير للمنتج</p>
+    <a href="http://example.insta" target="_blank">تواصل معنا</a>
+    </div>
+    
+    <!-- المنتج 2 -->
+    <div style="border: 1px solid black; padding: 20px; width: 200px; text-align: center;">
+    <h3>المنتج 2</h3>
+    <p>وصف قصير للمنتج</p>
+    <a href="http://example.insta" target="_blank">تواصل معنا</a>
+    </div>
+    
+    <!-- المنتج 3 -->
+    <div style="border: 1px solid black; padding: 20px; width: 200px; text-align: center;">
+    <h3>المنتج 3</h3>
+    <p>وصف قصير للمنتج</p>
+    <a href="http://example.insta" target="_blank">تواصل معنا</a>
+    </div>
+    
+    <!-- يمكنك إضافة المزيد بنفس الشكل -->
+    </div>
+
+</body>
+   </body>
+<head>
+<h1 style="color: black; font-size: 20px;">سارع بلطلب فان الكميه قليله والسعر محدود ملاحضه انته تكتب اي شيء تريده وهذه شغل التسويقب</h1>
+   
+   <body>
+   <div style="border: 1px solid black; padding: 20px; width: 200px; text-align: center;">
+   <h3>المنتج 1</h3>
+   <p>وصف قصير للمنتج</p>
+   
+   <!-- رابط التواصل -->
+   <a href="http://example.insta" 
+   style="display:block; margin-top:10px; text-decoration:none; color:#007bff;">
+   تواصل معنا
+   </a>
+   
+   <!-- زر المواصفات ضمن نفس المربع (ليس داخل <a>) -->
+   <a href="صفحة_المواصفات.html" 
+   style="display:block; margin-top:10px; padding:10px 15px; 
+   background-color:#007bff; color:white; text-decoration:none; 
+   border-radius:5px;">
+   المواصفات
+   </a>
+   <head>
+   <style>
+   /* ======== الخلفية السوداء ======== */
+   body {
+   background-color: #000;
+   color: #fff;
+   position: relative;
+   overflow: hidden;
+   font-family: Arial, sans-serif;
+   transition: color 0.3s;
+   }
+   
+   /* ======== كل النصوص متوهجة ======== */
+   body * {
+   text-shadow: 0 0 5px rgba(255,255,255,0.5),
+   0 0 10px rgba(255,255,255,0.3);
+   transition: all 0.3s;
+   }
+   
+   /* ======== عند تمرير الماوس على النص ======== */
+   body *:hover {
+   color: #0f0; /* أخضر متوهج */
+   text-shadow: 0 0 10px #0f0, 0 0 20px #0f0;
+   }
+   
+   /* ======== الخطوط الزرقاء المتحركة ======== */
+   .blue-line {
+   position: absolute;
+   width: 2px;
+   background: #00f;
+   opacity: 0;
+   animation: pulse 3s infinite;
+   z-index: 0;
+   }
+   
+   @keyframes pulse {
+   0% { opacity: 0; transform: scaleY(0.5); }
+   50% { opacity: 1; transform: scaleY(1.2); }
+   100% { opacity: 0; transform: scaleY(0.5); }
+   }
+   
+   /* ======== البحث والسجل ======== */
+   #search-container {
+   position: relative;
+   z-index: 10; /* فوق الخطوط */
+   margin: 20px;
+   }
+   
+   #search-input {
+   padding: 8px 12px;
+   width: 220px;
+   border-radius: 8px;
+   border: none;
+   outline: none;
+   background-color: rgba(255,255,255,0.05);
+   color: #fff;
+   }
+   
+   #search-btn {
+   padding: 8px 12px;
+   border: none;
+   border-radius: 8px;
+   background-color: #00f;
+   color: #fff;
+   cursor: pointer;
+   margin-left: 5px;
+   transition: all 0.3s;
+   }
+   
+   #search-btn:hover {
+   background-color: #0ff;
+   color: #000;
+   }
+   
+   #search-history {
+   margin-top: 10px;
+   list-style: none;
+   padding: 0;
+   }
+   
+   #search-history li {
+   background: rgba(0,0,255,0.1);
+   margin-bottom: 5px;
+   padding: 5px 10px;
+   border-radius: 5px;
+   cursor: pointer;
+   transition: all 0.3s;
+   }
+   
+   #search-history li:hover {
+   background: rgba(0,255,0,0.3); /* توهج أخضر عند المرور */
+   color: #0f0;
+   }
+   </style>
+   
+   <script>
+   document.addEventListener("DOMContentLoaded", function() {
+   // ======== إنشاء الخطوط الزرقاء ========
+   const numLines = 15;
+   for (let i = 0; i < numLines; i++) {
+   const line = document.createElement('div');
+   line.classList.add('blue-line');
+   line.style.left = (Math.random() * 100) + '%';
+   line.style.top = (Math.random() * 100) + '%';
+   line.style.height = (50 + Math.random() * 150) + 'px';
+   line.style.animationDelay = (Math.random() * 2) + 's';
+   document.body.appendChild(line);
+   }
+   
+   // ======== إنشاء خانة البحث تلقائيًا ========
+   const container = document.createElement("div");
+   container.id = "search-container";
+   container.innerHTML = `
+   <input type="text" id="search-input" placeholder="ابحث هنا..." />
+   <button id="search-btn">بحث</button>
+   <ul id="search-history"></ul>
+   `;
+   document.body.prepend(container);
+   
+   // ======== البحث والسجل ========
+   const searchInput = document.getElementById("search-input");
+   const searchBtn = document.getElementById("search-btn");
+   const searchHistory = document.getElementById("search-history");
+   
+   let history = JSON.parse(localStorage.getItem("searchHistory")) || [];
+   renderHistory();
+   
+   searchBtn.addEventListener("click", () => {
+   const query = searchInput.value.trim();
+   if (query) {
+   history.unshift(query);
+   history = [...new Set(history)];
+   if (history.length > 10) history.pop();
+   localStorage.setItem("searchHistory", JSON.stringify(history));
+   renderHistory();
+   searchInput.value = "";
+   }
+   });
+   
+   function renderHistory() {
+   searchHistory.innerHTML = "";
+   history.forEach(item => {
+   const li = document.createElement("li");
+   li.textContent = item;
+   li.addEventListener("click", () => {
+   searchInput.value = item;
+   searchInput.focus();
+   });
+   searchHistory.appendChild(li);
+   });
+   }
+   });
+   </script>
+   </head>
+   <head>
+   <style>
+   /* ======== الخلفية السوداء والنصوص ======== */
+   body {
+   background-color: #000;
+   color: #fff;
+   position: relative;
+   overflow: hidden;
+   font-family: Arial, sans-serif;
+   transition: color 0.3s;
+   }
+   
+   body * {
+   text-shadow: 0 0 5px rgba(255,255,255,0.5),
+   0 0 10px rgba(255,255,255,0.3);
+   transition: all 0.3s;
+   }
+   
+   body *:hover {
+   color: #0f0;
+   text-shadow: 0 0 10px #0f0, 0 0 20px #0f0;
+   }
+   
+   /* ======== الخطوط الزرقاء ======== */
+   .blue-line {
+   position: absolute;
+   width: 2px;
+   background: #00f;
+   opacity: 0;
+   animation: pulse 3s infinite;
+   z-index: 0;
+   }
+   
+   @keyframes pulse {
+   0% { opacity: 0; transform: scaleY(0.5); }
+   50% { opacity: 1; transform: scaleY(1.2); }
+   100% { opacity: 0; transform: scaleY(0.5); }
+   }
+   
+   /* ======== الدوائر المتوهجة ======== */
+   .glowing-circle {
+   position: absolute;
+   border-radius: 50%;
+   background: rgba(0, 255, 255, 0.3);
+   width: 20px;
+   height: 20px;
+   animation: float 8s infinite alternate;
+   z-index: 0;
+   }
+   
+   @keyframes float {
+   0% { transform: translateY(0) translateX(0) scale(1); opacity: 0.5; }
+   50% { transform: translateY(-100px) translateX(50px) scale(1.5); opacity: 1; }
+   100% { transform: translateY(0) translateX(0) scale(1); opacity: 0.5; }
+   }
+   
+   /* ======== البحث والسجل ======== */
+   #search-container {
+   position: relative;
+   z-index: 10; /* فوق الخلفية */
+   margin: 20px;
+   }
+   
+   #search-input {
+   padding: 8px 12px;
+   width: 220px;
+   border-radius: 8px;
+   border: none;
+   outline: none;
+   background-color: rgba(255,255,255,0.05);
+   color: #fff;
+   }
+   
+   #search-btn {
+   padding: 8px 12px;
+   border: none;
+   border-radius: 8px;
+   background-color: #00f;
+   color: #fff;
+   cursor: pointer;
+   margin-left: 5px;
+   transition: all 0.3s;
+   }
+   
+   #search-btn:hover {
+   background-color: #0ff;
+   color: #000;
+   }
+   
+   #search-history {
+   margin-top: 10px;
+   list-style: none;
+   padding: 0;
+   }
+   
+   #search-history li {
+   background: rgba(0,0,255,0.1);
+   margin-bottom: 5px;
+   padding: 5px 10px;
+   border-radius: 5px;
+   cursor: pointer;
+   transition: all 0.3s;
+   }
+   
+   #search-history li:hover {
+   background: rgba(0,255,0,0.3);
+   color: #0f0;
+   }
+   </style>
+   
+   <script>
+   document.addEventListener("DOMContentLoaded", function() {
+   // ======== إنشاء الخطوط الزرقاء ========
+   const numLines = 15;
+   for (let i = 0; i < numLines; i++) {
+   const line = document.createElement('div');
+   line.classList.add('blue-line');
+   line.style.left = (Math.random() * 100) + '%';
+   line.style.top = (Math.random() * 100) + '%';
+   line.style.height = (50 + Math.random() * 150) + 'px';
+   line.style.animationDelay = (Math.random() * 2) + 's';
+   document.body.appendChild(line);
+   }
+   
+   // ======== إنشاء الدوائر المتوهجة ========
+   const numCircles = 20;
+   for (let i = 0; i < numCircles; i++) {
+   const circle = document.createElement('div');
+   circle.classList.add('glowing-circle');
+   circle.style.width = circle.style.height = (10 + Math.random() * 30) + 'px';
+   circle.style.left = (Math.random() * 100) + '%';
+   circle.style.top = (Math.random() * 100) + '%';
+   circle.style.animationDuration = (5 + Math.random() * 10) + 's';
+   document.body.appendChild(circle);
+   }
+   
+  
+   document.body.prepend(container);
+   
+   // ======== البحث والسجل ========
+   const searchInput = document.getElementById("search-input");
+   const searchBtn = document.getElementById("search-btn");
+   const searchHistory = document.getElementById("search-history");
+   
+   let history = JSON.parse(localStorage.getItem("searchHistory")) || [];
+   renderHistory();
+   
+   searchBtn.addEventListener("click", () => {
+   const query = searchInput.value.trim();
+   if (query) {
+   history.unshift(query);
+   history = [...new Set(history)];
+   if (history.length > 10) history.pop();
+   localStorage.setItem("searchHistory", JSON.stringify(history));
+   renderHistory();
+   searchInput.value = "";
+   }
+   });
+   
+   function renderHistory() {
+   searchHistory.innerHTML = "";
+   history.forEach(item => {
+   const li = document.createElement("li");
+   li.textContent = item;
+   li.addEventListener("click", () => {
+   searchInput.value = item;
+   searchInput.focus();
+   });
+   searchHistory.appendChild(li);
+   });
+   }
+   });
+   </script>
+   </head>
+   <head>
+   <h1>لتواصل لعمل اي موقع الكتروني </h1>
+   <style>
+   /* ======== زر التواصل ======== */
+   #contact-btn {
+   position: fixed;
+   bottom: 30px;
+   right: 30px;
+   background-color: #00f; /* أزرق */
+   color: #fff;
+   padding: 12px 20px;
+   border-radius: 50px;
+   font-size: 16px;
+   font-weight: bold;
+   cursor: pointer;
+   z-index: 100;
+   box-shadow: 0 0 10px rgba(0,0,255,0.5);
+   transition: all 0.3s;
+   }
+   
+   #contact-btn:hover {
+   background-color: #0ff; /* أزرق فاتح */
+   color: #000;
+   box-shadow: 0 0 20px rgba(0,255,255,0.7);
+   }
+   </style>
+   
+   <script>
+   // ======== إنشاء الزر تلقائيًا ========
+   document.addEventListener("DOMContentLoaded", function() {
+   const btn = document.createElement("button");
+   btn.id = "contact-btn";
+   btn.textContent = "تواصل معنا";
+   btn.onclick = () => {
+   window.open("https://t.me/apaas2014", "_blank");
+   };
+   document.body.appendChild(btn);
+   });
+   </script>
+   </div>
+   </body>
+   </html>
